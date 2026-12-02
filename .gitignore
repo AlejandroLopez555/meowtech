@@ -1,0 +1,23 @@
+# Dependencias y compilados
+node_modules/
+dist/
+target/
+
+# Editores
+.idea/
+.vscode/
+*.iml
+
+# Secretos y configuración local (NUNCA se suben)
+application-local.properties
+.env
+.env.local
+*.pem
+
+# Archivos subidos por el admin
+uploads/
+
+# Sistema y logs
+.DS_Store
+Thumbs.db
+*.log
