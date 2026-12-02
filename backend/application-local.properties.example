@@ -1,0 +1,12 @@
+# Copia este archivo a src/main/resources/application-local.properties
+# y reemplaza los valores.
+
+spring.datasource.password=tu_password_de_postgres
+
+app.admin.username=admin
+app.admin.password=una_password_segura
+
+# Mínimo 32 caracteres, aleatoria
+app.jwt.secret=cambia-esto-por-una-clave-larga-y-aleatoria
+
+spring.jpa.show-sql=true
